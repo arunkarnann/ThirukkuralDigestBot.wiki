@@ -1,0 +1,1 @@
+A simple telegram bot that used [pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI)  to deliver a random Poem to the user upon request. Deployed in Heroku.check the bot [here](https://telegram.me/thirukuralbot).
